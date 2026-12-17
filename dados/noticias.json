@@ -1,75 +1,5 @@
 [
   {
-    "coletado_em": "2026-11-07T18:21:05.548470+00:00",
-    "titulo": "Bombeiros continuam buscas em prédio que desabou no Brás",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/bombeiros-continuam-buscas-em-predio-que-desabou-no-bras",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 14:37:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-07T19:11:24.444877+00:00",
-    "titulo": "Enem: confira as regras, os horários e os itens proibidos na prova",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enem-confira-regras-os-horarios-e-os-itens-proibidos-na-prova",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 14:52:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-07T19:11:24.444877+00:00",
-    "titulo": "Covid-19: pelo menos 5 estados registram aumento de casos graves",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/covid-19-pelo-menos-5-estados-registram-aumento-de-casos-graves",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 15:30:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-07T21:20:40.270166+00:00",
-    "titulo": "Brasil sofre goleada e termina em 4º lugar no Mundial Feminino Sub-17",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/brasil-sofre-goleada-e-termina-em-4o-lugar-no-mundial-feminino-sub-17",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 16:48:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-07T21:20:40.270166+00:00",
-    "titulo": "TV Brasil transmite jogo entre Ferroviária e Paulista Sub-20 Petrobras",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/tv-brasil-transmite-jogo-entre-ferroviaria-e-paulista-sub-20-petrobras",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 17:06:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-07T21:20:40.270166+00:00",
-    "titulo": "Anvisa vai certificar insumos farmacêuticos ativos fabricados no país",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-vai-certificar-insumos-farmaceuticos-ativos-fabricados-no-pais",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 17:07:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-07T21:56:22.609190+00:00",
-    "titulo": "Rio de Janeiro registra chuva intensa e rajadas de vento",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/rio-de-janeiro-registra-chuva-intensa-e-rajadas-de-vento",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 18:16:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-08T00:59:05.639571+00:00",
-    "titulo": "Frente fria provoca queda de temperatura e risco de tempestades",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/frente-fria-provoca-queda-de-temperatura-e-risco-de-tempestades",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 18:59:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-08T05:24:21.879278+00:00",
-    "titulo": "Grêmio avança à final da Copa do Brasil após empate com Atlético-MG",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/gremio-avanca-final-da-copa-do-brasil-apos-empate-com-atletico-mg",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sat, 07 Nov 2026 21:33:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-08T11:38:30.771231+00:00",
-    "titulo": "Enem 2026: candidatos precisam chegar antes das 13h no local da prova",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enem-2026-candidatos-precisam-chegar-antes-das-13h-no-local-da-prova",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sun, 08 Nov 2026 07:02:00 -0300"
-  },
-  {
     "coletado_em": "2026-11-08T11:38:30.771231+00:00",
     "titulo": "Notas do Enem são critério de acesso para faculdades públicas",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/notas-do-enem-sao-criterio-de-acesso-para-faculdades-publicas",
@@ -6998,5 +6928,75 @@
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
     "fonte": "Agencia Brasil",
     "publicado_em": "Thu, 17 Dec 2026 17:00:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 18:11:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Gilmar pede sessão urgente para limitar decisões individuais no STF",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 18:16:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
+    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 18:19:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "TSE suspende diplomação de Deltan Dallagnol",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 18:54:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 19:11:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 19:21:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA",
+    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 19:22:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Lula destaca papel das Forças Armadas na defesa da democracia",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 19:53:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 19:59:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-17T23:56:22.503818+00:00",
+    "titulo": "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão",
+    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 17 Dec 2026 20:06:00 -0300"
   }
 ]
