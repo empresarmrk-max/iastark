@@ -1,13 +1,6 @@
 [
   {
     "coletado_em": "2026-11-08T16:14:10.230408+00:00",
-    "titulo": "Enem 2026 estreia apoio emocional e novas regras de acessibilidade",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enem-2026-estreia-apoio-emocional-e-novas-regras-de-acessibilidade",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sun, 08 Nov 2026 11:40:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-08T16:14:10.230408+00:00",
     "titulo": "Dez pessoas morrem em acidente em Barra Mansa, no Rio de Janeiro",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/dez-pessoas-morrem-em-acidente-em-barra-mansa-no-rio-de-janeiro",
     "fonte": "Agencia Brasil",
@@ -6998,5 +6991,12 @@
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
     "fonte": "Agencia Brasil",
     "publicado_em": "Thu, 17 Dec 2026 22:41:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-18T11:11:10.933899+00:00",
+    "titulo": "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Fri, 18 Dec 2026 06:45:00 -0300"
   }
 ]
