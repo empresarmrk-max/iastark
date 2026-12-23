@@ -1,75 +1,5 @@
 [
   {
-    "coletado_em": "2026-11-11T14:23:48.674311+00:00",
-    "titulo": "Faturamento da indústria sobe 0,8% em setembro, mostra CNI",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/faturamento-da-industria-sobe-08-em-setembro-mostra-cni",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 10:02:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T14:23:48.674311+00:00",
-    "titulo": "Setor de serviços varia -0,1% em setembro, impactado pelos transportes",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-de-servicos-varia-01-em-setembro-impactado-pelos-transportes",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 10:15:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T14:23:48.674311+00:00",
-    "titulo": "Saques da poupança superam depósitos em R$ 8,88 bilhões em outubro",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/saques-da-poupanca-superam-depositos-em-r-888-bilhoes-em-outubro",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 10:20:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T15:12:39.061696+00:00",
-    "titulo": "Lula: planeta não pode esperar em meio a guerras e conflitos",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-planeta-nao-pode-esperar-em-meio-guerras-e-conflitos",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 11:02:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T15:12:39.061696+00:00",
-    "titulo": "Trabalhadores espanhóis fazem primeira greve geral em 14 anos",
-    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trabalhadores-espanhois-fazem-primeira-greve-geral-em-14-anos",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 11:03:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T16:12:16.101946+00:00",
-    "titulo": "CLDF aprova reeleição de membros da Mesa Diretora",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/cldf-aprova-reeleicao-de-membros-da-mesa-diretora",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 11:50:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T16:12:16.101946+00:00",
-    "titulo": "Congresso prorroga por 60 dias MP que proíbe bets no país",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/congresso-prorroga-por-60-dias-mp-que-proibe-bets-no-pais",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 11:57:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T17:18:37.200040+00:00",
-    "titulo": "Concurso da Transpetro terá novos locais de prova em quatro estados",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/concurso-da-transpetro-tera-novos-locais-de-prova-em-quatro-estados",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 13:02:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T17:18:37.200040+00:00",
-    "titulo": "Em alta, produção de veículos ultrapassa 250 mil unidades em outubro",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/em-alta-producao-de-veiculos-ultrapassa-250-mil-unidades-em-outubro",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 13:30:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-11T17:18:37.200040+00:00",
-    "titulo": "Reforma tributária: governo apresentará texto para facilitar adaptação",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/reforma-tributaria-governo-apresentara-texto-para-facilitar-adaptacao",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Wed, 11 Nov 2026 13:32:00 -0300"
-  },
-  {
     "coletado_em": "2026-11-11T18:09:19.561562+00:00",
     "titulo": "Governo apresentará texto que facilita adaptação à reforma tributária",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-apresentara-texto-que-facilita-adaptacao-a-reforma-tributaria",
@@ -6998,5 +6928,75 @@
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
     "fonte": "Agencia Brasil",
     "publicado_em": "Tue, 22 Dec 2026 21:50:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 10:00:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 10:36:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 10:42:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 10:49:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 11:34:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 11:40:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Paraguai declara catástrofe climática em todo o país",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 11:48:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 12:09:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Sobe para dois número de mortos em desabamento na Grande SP",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 12:49:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-23T16:43:37.590432+00:00",
+    "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 23 Dec 2026 12:56:00 -0300"
   }
 ]
