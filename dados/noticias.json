@@ -1,33 +1,5 @@
 [
   {
-    "coletado_em": "2026-11-13T00:29:47.654649+00:00",
-    "titulo": "Tesouro Nacional identifica vazamento de dados de 30 mil cadastros",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tesouro-nacional-identifica-vazamento-de-dados-de-30-mil-cadastros",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Thu, 12 Nov 2026 20:48:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-13T01:46:03.255672+00:00",
-    "titulo": "MP apura desvio de R$ 21 milhões em eventos esportivos na cidade de SP",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/mp-apura-desvio-de-r-21-milhoes-em-eventos-esportivos-na-cidade-de-sp",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Thu, 12 Nov 2026 21:13:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-13T01:46:03.255672+00:00",
-    "titulo": "PGR é contra revisar condenação de Jair Bolsonaro",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pgr-e-contra-revisar-condenacao-de-jair-bolsonaro",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Thu, 12 Nov 2026 21:26:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-13T01:46:03.255672+00:00",
-    "titulo": "STF encerra processo sobre perdas inflacionárias em planos econômicos",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-encerra-processo-sobre-perdas-inflacionarias-em-planos-economicos",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Thu, 12 Nov 2026 21:35:00 -0300"
-  },
-  {
     "coletado_em": "2026-11-13T01:46:03.255672+00:00",
     "titulo": "Senado aprova texto-base de pacote que prevê economia de até R$ 60 bi",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/senado-aprova-texto-base-de-pacote-que-preve-economia-de-ate-r-60-bi",
@@ -6998,5 +6970,33 @@
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
     "fonte": "Agencia Brasil",
     "publicado_em": "Sat, 26 Dec 2026 17:08:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-27T15:43:16.776372+00:00",
+    "titulo": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Sun, 27 Dec 2026 09:49:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-27T15:43:16.776372+00:00",
+    "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Sun, 27 Dec 2026 10:17:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-27T15:43:16.776372+00:00",
+    "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Sun, 27 Dec 2026 10:48:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-27T15:43:16.776372+00:00",
+    "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Sun, 27 Dec 2026 11:00:00 -0300"
   }
 ]
