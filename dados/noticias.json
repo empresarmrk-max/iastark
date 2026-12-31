@@ -1,47 +1,5 @@
 [
   {
-    "coletado_em": "2026-11-15T20:12:22.278020+00:00",
-    "titulo": "Exposição no Rio resgata delicadeza e humanidade de João Cândido",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/exposicao-no-rio-resgata-delicadeza-e-humanidade-de-joao-candido",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sun, 15 Nov 2026 16:27:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-15T20:57:05.985876+00:00",
-    "titulo": "Inmet prevê tempestades no Centro-Sul do país até segunda-feira",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/inmet-preve-tempestades-no-centro-sul-do-pais-ate-segunda-feira",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sun, 15 Nov 2026 16:34:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-15T22:23:42.809657+00:00",
-    "titulo": "Pará tem 61 cidades em situação de emergência por incêndios florestais",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/para-tem-61-cidades-em-situacao-de-emergencia-por-incendios-florestais",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sun, 15 Nov 2026 18:35:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-15T22:23:42.809657+00:00",
-    "titulo": "Inter conquista Copa do Brasil de futebol feminino sobre o Flamengo",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/inter-conquista-copa-do-brasil-de-futebol-feminino-sobre-o-flamengo",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sun, 15 Nov 2026 18:42:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-15T23:15:14.473157+00:00",
-    "titulo": "Brasil encerra Grand Prix de Judô em 1º lugar no quadro de medalhas",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/brasil-encerra-grand-prix-de-judo-em-1o-lugar-no-quadro-de-medalhas",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sun, 15 Nov 2026 18:55:00 -0300"
-  },
-  {
-    "coletado_em": "2026-11-15T23:15:14.473157+00:00",
-    "titulo": "Clubes, Ministério e FPF repudiam agressões em final Sub-20 feminina",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/clubes-ministerio-e-fpf-repudiam-agressoes-em-final-sub-20-feminina",
-    "fonte": "Agencia Brasil",
-    "publicado_em": "Sun, 15 Nov 2026 19:14:00 -0300"
-  },
-  {
     "coletado_em": "2026-11-16T01:21:37.014512+00:00",
     "titulo": "Gabarito do Enem sai na quarta-feira, e resultado em 18 de janeiro",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/gabarito-do-enem-sai-na-quarta-feira-e-resultado-em-18-de-janeiro",
@@ -6998,5 +6956,47 @@
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
     "fonte": "Agencia Brasil",
     "publicado_em": "Wed, 30 Dec 2026 20:49:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-31T11:39:47.995943+00:00",
+    "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 30 Dec 2026 21:22:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-31T11:39:47.995943+00:00",
+    "titulo": "Lula diz que buscará posto para Marina Silva a nível internacional",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Wed, 30 Dec 2026 21:45:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-31T11:39:47.995943+00:00",
+    "titulo": "Corredores amadores temem calor, mas celebram São Silvestre",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corredores-amadores-temem-calor-mas-celebram-sao-silvestre",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 31 Dec 2026 07:23:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-31T11:39:47.995943+00:00",
+    "titulo": "Ano paralímpico brasileiro tem pódio na neve e recordes mundiais",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/ano-paralimpico-brasileiro-tem-podio-na-neve-e-recordes-mundiais",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 31 Dec 2026 07:32:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-31T11:39:47.995943+00:00",
+    "titulo": "São Silvestre: Nubia de Oliveira repete 3° lugar dos últimos anos",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-nubia-de-oliveira-repete-3deg-lugar-dos-ultimos-anos",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 31 Dec 2026 07:42:00 -0300"
+  },
+  {
+    "coletado_em": "2026-12-31T11:39:47.995943+00:00",
+    "titulo": "Queniano Samwel Nyamai Mailu vence a São Silvestre",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/queniano-samwel-nyamai-mailu-vence-sao-silvestre",
+    "fonte": "Agencia Brasil",
+    "publicado_em": "Thu, 31 Dec 2026 08:02:00 -0300"
   }
 ]
